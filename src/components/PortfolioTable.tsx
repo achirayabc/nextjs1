@@ -9,14 +9,14 @@ export default function PortfolioTable() {
 
   if (portfolios.length === 0) {
     return (
-      <div className="p-6 text-center text-gray-600">
+      <div className="p-6 text-center text-black">
         ยังไม่มีข้อมูล Portfolio
       </div>
     );
   }
 
   return (
-    <div className="overflow-x-auto p-4">
+    <div className="overflow-x-auto p-4 text-black">
       <table className="min-w-full border border-gray-200 bg-white shadow rounded">
         <thead className="bg-pink-500 text-white">
           <tr>

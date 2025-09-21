@@ -33,7 +33,7 @@ export default function PortfolioForm() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-50 py-10">
+    <div className="min-h-screen bg-gray-50 py-10 text-black">
       <form
         onSubmit={handleSubmit(onSubmit)}
         className="max-w-2xl mx-auto bg-white p-8 rounded-2xl shadow space-y-5"
@@ -47,24 +47,20 @@ export default function PortfolioForm() {
             <input
               {...register("firstName")}
               placeholder="ชื่อ"
-              className="border p-3 w-full rounded focus:ring focus:ring-pink-200"
+              className="border p-3 w-full rounded focus:ring focus:ring-pink-200 text-black"
             />
             {errors.firstName && (
-              <p className="text-red-500 text-sm mt-1">
-                {errors.firstName.message}
-              </p>
+              <p className="text-red-500 text-sm mt-1">{errors.firstName.message}</p>
             )}
           </div>
           <div>
             <input
               {...register("lastName")}
               placeholder="นามสกุล"
-              className="border p-3 w-full rounded focus:ring focus:ring-pink-200"
+              className="border p-3 w-full rounded focus:ring focus:ring-pink-200 text-black"
             />
             {errors.lastName && (
-              <p className="text-red-500 text-sm mt-1">
-                {errors.lastName.message}
-              </p>
+              <p className="text-red-500 text-sm mt-1">{errors.lastName.message}</p>
             )}
           </div>
         </div>
@@ -72,19 +68,19 @@ export default function PortfolioForm() {
         <input
           {...register("address")}
           placeholder="ที่อยู่"
-          className="border p-3 w-full rounded focus:ring focus:ring-pink-200"
+          className="border p-3 w-full rounded focus:ring focus:ring-pink-200 text-black"
         />
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <input
             {...register("phone")}
             placeholder="เบอร์โทร"
-            className="border p-3 w-full rounded focus:ring focus:ring-pink-200"
+            className="border p-3 w-full rounded focus:ring focus:ring-pink-200 text-black"
           />
           <input
             {...register("school")}
             placeholder="โรงเรียน"
-            className="border p-3 w-full rounded focus:ring focus:ring-pink-200"
+            className="border p-3 w-full rounded focus:ring focus:ring-pink-200 text-black"
           />
         </div>
 
@@ -93,35 +89,33 @@ export default function PortfolioForm() {
           step="0.01"
           {...register("gpa", { valueAsNumber: true })}
           placeholder="GPA"
-          className="border p-3 w-full rounded focus:ring focus:ring-pink-200"
+          className="border p-3 w-full rounded focus:ring focus:ring-pink-200 text-black"
         />
 
         <input
           {...register("talents")}
           placeholder="ความสามารถพิเศษ"
-          className="border p-3 w-full rounded focus:ring focus:ring-pink-200"
+          className="border p-3 w-full rounded focus:ring focus:ring-pink-200 text-black"
         />
         <input
           {...register("reason")}
           placeholder="เหตุผลในการสมัคร"
-          className="border p-3 w-full rounded focus:ring focus:ring-pink-200"
+          className="border p-3 w-full rounded focus:ring focus:ring-pink-200 text-black"
         />
         <input
           {...register("major")}
           placeholder="สาขาที่เลือก"
-          className="border p-3 w-full rounded focus:ring focus:ring-pink-200"
+          className="border p-3 w-full rounded focus:ring focus:ring-pink-200 text-black"
         />
         <input
           {...register("university")}
           placeholder="มหาวิทยาลัย"
-          className="border p-3 w-full rounded focus:ring focus:ring-pink-200"
+          className="border p-3 w-full rounded focus:ring focus:ring-pink-200 text-black"
         />
 
         {/* ปุ่มเลือกไฟล์ */}
-        <label className="block text-center">
-          <span className="text-sm font-medium text-gray-700">
-            อัปโหลดรูปภาพนักเรียน
-          </span>
+        <label className="block text-center text-black">
+          <span className="text-sm font-medium">อัปโหลดรูปภาพนักเรียน</span>
           <input
             type="file"
             accept="image/*"
